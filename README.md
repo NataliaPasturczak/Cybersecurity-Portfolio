@@ -33,7 +33,7 @@ Obecnie rozwijam swoje kompetencje w zakresie cyberbezpieczeństwa poprzez udzia
 
 | Project | Skills | Status |
 |---|---|---|
-| IT Asset Inventory | Hardware and system diagnostics | Completed |
+| [IT Asset Inventory](01-IT-Asset-Inventory/) | Hardware and system diagnostics | Completed |
 | Cybersecurity Home Lab | Virtualization and Kali Linux | In progress |
 
 ## Learning goals | Cele edukacyjne
