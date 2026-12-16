@@ -72,3 +72,4 @@ Inwentaryzacja zasobów IT wspiera zarządzanie zasobami, ocenę ryzyka, zarząd
 ## Data privacy | Ochrona danych
 
 Personal information, serial numbers and unique device identifiers have been excluded from this public documentation.
+
